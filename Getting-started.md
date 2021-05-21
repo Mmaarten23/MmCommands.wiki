@@ -1,5 +1,3 @@
-# Getting started
-
 MmCommands provides a way for developers to spend less time implementing the overhead of their commands by offering an easy API that takes care of dispatching, auto-completion, permission handling and so much more!
 
 ## 1 Including dependency
