@@ -50,7 +50,7 @@ import com.mmaarten.mmcommands.MmCommandHandler;
 public class MyPlugin extends JavaPlugin {
     @Override
     public void onEnable() {
-        Bukkit.getPluginCommand().setExecutor(new MmCommandHandler())
+        Bukkit.getPluginCommand().setExecutor(new MmCommandHandler());
     }
 }
 ```
