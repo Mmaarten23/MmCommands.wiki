@@ -1,4 +1,4 @@
-previous: [Options](https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options)
+<div align="center"><a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Configuring the options</a> &#8592;</div>
 
 # Recapitulating
 If you are following the getting started tutorial, you should currently have something like this inside of your main class:
@@ -99,5 +99,4 @@ public class MyCommand extends MmCommand {
 - If you want to return "no completions", return an empty list. Not `null`.
 
 
-
-previous: [Options](Configuring-the-options)
+<div align="center"><a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Configuring the options</a> &#8592;</div>
