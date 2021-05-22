@@ -1,7 +1,5 @@
 <div align="center">&#8594; <a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Configuring the options</a></div>
 
-MmCommands provides a way for developers to spend less time implementing the overhead of their commands by offering an easy API that takes care of dispatching, auto-completion, permission handling and so much more!
-
 ## 1 Including dependency
 To use this API, you will need to add it as a dependency to your project. 
 ### Maven
