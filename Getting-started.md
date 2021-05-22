@@ -56,3 +56,4 @@ public class MyPlugin extends JavaPlugin {
 ```
 This will attach a default MmCommandHandler to the plugincommand. This in itself will not add too much functionality but it is the first step to working with this API.
 
+<div style="text-align: right">next: <a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Options</a></div>
