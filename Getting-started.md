@@ -30,6 +30,10 @@ dependencies {
     compileOnly "com.mmaarten:MmCommands:1.0.0"
 }
 ```
+
+### External jar
+If you wish to use the dependency as an external jar, you can clone this repository and build the project yourself (Maven). Please note that this is not recommended and support will not be provided if the dependency is not being handeld by either maven/gradle.
+
 ## 2 Plugin.yml
 This API is a handler for a registered [plugincommand](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/command/PluginCommand.html). If you do not yet have a command registered, please do so now by following this pattern inside of the `plugin.yml`:
 ```yaml
