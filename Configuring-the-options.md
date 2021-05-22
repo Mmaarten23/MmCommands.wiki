@@ -1,6 +1,6 @@
 previous: [Getting started](https://github.com/Mmaarten23/MmCommands/wiki/Getting-started)
 
-## Recapitulating
+# Recapitulating
 If you followed the getting started tutorial, you should currently have something like this inside of your main class:
 ```java
 package com.mmaarten.myplugin;
@@ -14,7 +14,7 @@ public class MyPlugin extends JavaPlugin {
     }
 }
 ```
-## Options
+# Options
 Before adding any subcommands, you may want to modify any options on the handler. You can do so by calling the option methods on the MmCommandHandler instance (preferably before setting the executor).
 An example of how to do this would be:
 ```java
