@@ -3,10 +3,6 @@ previous: [Getting started](https://github.com/Mmaarten23/MmCommands/wiki/Gettin
 # Recapitulating
 If you followed the getting started tutorial, you should currently have something like this inside of your main class:
 ```java
-package com.mmaarten.myplugin;
-
-import com.mmaarten.mmcommands.MmCommandHandler;
-
 public class MyPlugin extends JavaPlugin {
     @Override
     public void onEnable() {
@@ -18,10 +14,6 @@ public class MyPlugin extends JavaPlugin {
 Before adding any subcommands, you may want to modify any options on the handler. You can do so by calling the option methods on the MmCommandHandler instance (preferably before setting the executor).
 An example of how to do this would be:
 ```java
-package com.mmaarten.myplugin;
-
-import com.mmaarten.mmcommands.MmCommandHandler;
-
 public class MyPlugin extends JavaPlugin {
     @Override
     public void onEnable() {
@@ -63,10 +55,6 @@ The properties of the subcommand (name, aliases, type, permission and descriptio
 # Example
 After configuring the options for the handler, your main class may look something like this:
 ```java
-package com.mmaarten.myplugin;
-
-import com.mmaarten.mmcommands.MmCommandHandler;
-
 public class MyPlugin extends JavaPlugin {
     @Override
     public void onEnable() {
