@@ -1,4 +1,4 @@
-<div align="right"> next: <a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Options</a></div>
+<div align="center">&#8594; <a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Configuring the options</a></div>
 
 MmCommands provides a way for developers to spend less time implementing the overhead of their commands by offering an easy API that takes care of dispatching, auto-completion, permission handling and so much more!
 
@@ -58,4 +58,4 @@ public class MyPlugin extends JavaPlugin {
 ```
 This will attach a default MmCommandHandler to the plugincommand. This in itself will not add too much functionality but it is the first step to working with this API.
 
-<div align="right"> next: <a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Options</a></div>
+<div align="center">&#8594; <a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Configuring the options</a></div>
