@@ -1,4 +1,4 @@
-previous: [getting started](https://github.com/Mmaarten23/MmCommands/wiki/Getting-started)
+previous: [Getting started](https://github.com/Mmaarten23/MmCommands/wiki/Getting-started)
 
 ## Recapitulating
 If you followed the getting started tutorial, you should currently have something like this inside of your main class:
@@ -90,4 +90,4 @@ public class MyPlugin extends JavaPlugin {
 - When using multiple lines, make sure to repeat the color code after the new line character. So `&7Hello\nworld` becomes `&7Hello\n&7world`
 
 
-previous: [getting started](https://github.com/Mmaarten23/MmCommands/wiki/Getting-started)
+previous: [Getting started](https://github.com/Mmaarten23/MmCommands/wiki/Getting-started)
