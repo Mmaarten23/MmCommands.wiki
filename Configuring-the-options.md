@@ -1,4 +1,5 @@
 <div align="center"><a href="https://github.com/Mmaarten23/MmCommands/wiki/Getting-started">Getting started</a> &#8592; | &#8594; <a href="https://github.com/Mmaarten23/MmCommands/wiki/Creating-commands">Creating commands</a></div>
+
 # Recapitulating
 If you followed the getting started tutorial, you should currently have something like this inside of your main class:
 ```java
