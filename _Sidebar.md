@@ -1,3 +1,4 @@
+[Home](https://github.com/Mmaarten23/MmCommands/wiki)
 # Getting started tutorial
  [Getting started](Getting-started)
 
