@@ -93,6 +93,20 @@ public class MyCommand extends MmCommand {
     }
 }
 ```
+Adding this command to the handler results in this main class:
+```java
+public class MyPlugin extends JavaPlugin {
+    @Override
+    public void onEnable() {
+        MmCommandHandler handler = new MmCommandHandler();
+        handler.useHelp()
+                //...
+                .helpPropertyValueSpacer("&7: &d");
+        handler.addCommand(new MyCommand());
+        Bukkit.getPluginCommand().setExecutor(handler);
+    }
+}
+```
 
 # Additional notes
 - Returning `null` as result of the onTabComplete() method can have varying results. If your MmCommandHandler is setup to not generate tab completions for subcommands, this will default to the default tabcomplete handler meaning that it will suggest online player names. If the handler has the generateTabCompletions option enabled, returning `null` will make the MmCommandHandler append any subcommands to a new list and use that list to suggest completions. If no subcommands are registered, no completions will be suggested.
