@@ -1,4 +1,4 @@
-<div align="center"><a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Configuring the options</a> &#8592;</div>
+<div align="center"><a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Configuring the options</a> &#8592; | &#8594; <a href="https://github.com/Mmaarten23/MmCommands/wiki/Creating-subcommands">Creating subcommands</a></div>
 
 # Recapitulating
 If you are following the getting started tutorial, you should currently have something like this inside of your main class:
