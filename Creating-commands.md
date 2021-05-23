@@ -99,4 +99,4 @@ public class MyCommand extends MmCommand {
 - If you want to return "no completions", return an empty list. Not `null`.
 
 
-<div align="center"><a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Configuring the options</a> &#8592;</div>
+<div align="center"><a href="https://github.com/Mmaarten23/MmCommands/wiki/Configuring-the-options">Configuring the options</a> &#8592; | &#8594; <a href="https://github.com/Mmaarten23/MmCommands/wiki/Creating-subcommands">Creating subcommands</a></div>
