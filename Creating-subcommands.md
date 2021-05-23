@@ -147,3 +147,6 @@ Please note that in this example, the tabcompletions for bold and italics were m
 - Subcommands can be chained to multiple MmCommands. A subcommand 'set' can be both chained to `/castles border type set` and `/castles border set`.
 - It is not possible to chain a subcommand to the base command directly. `/castles set` and `/castles border set` will require 2 'set' classes.
 - It is not necessary to include the possible subcommands in the arguments of the parent command. In the help menu, a help entry will be added for each combination of subcommands that the executor has permission for automatically.
+
+
+<div align="center"><a href="https://github.com/Mmaarten23/MmCommands/wiki/Creating-commands">Creating commands</a> &#8592;</div>
