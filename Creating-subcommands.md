@@ -140,6 +140,7 @@ public class MyCommandItalics extends MmCommand {
 }
 ```
 </details> 
+
 Please note that in this example, the tabcompletions for bold and italics were manually added to the command class. If `.generateTabCompletions()` was called on the handler, this would be done automatically. 
 
 # Additional notes
