@@ -11,6 +11,7 @@ public class MyPlugin extends JavaPlugin {
                 .generateTabCompletions()
                 // ...
                 .helpPropertyValueSpacer("&7: &d");
+        handler.addCommand(new MyCommand());
         Bukkit.getPluginCommand().setExecutor(handler);
     }
 }
@@ -50,7 +51,7 @@ Linking subcommands to other (sub)commands can be achieved by calling the `withS
 # Example
 If we were to add two subcommands to our example (`bold`, `italics`), who both have their own permission node, description and have no aliases, this might look something like this: 
 <details>
-  <summary>Main class (unchanged)</summary>
+  <summary>Main class</summary>
 
   ```java
 public class MyPlugin extends JavaPlugin {
@@ -61,6 +62,10 @@ public class MyPlugin extends JavaPlugin {
                 .generateTabCompletions()
                 // ...
                 .helpPropertyValueSpacer("&7: &d");
+        handler.addCommand(new MyCommand()
+            .withSubCommand(new MyCommandBold())
+            .withSubCommand(new MyCommandItalics())
+        );
         Bukkit.getPluginCommand().setExecutor(handler);
     }
 }
