@@ -7,3 +7,6 @@
  [Creating commands](Creating-commands)
  
  [Creating subcommands](Creating-subcommands)
+
+# Further reading
+ [Overwritting handler methods](Overwritting-handler-methods)
