@@ -122,7 +122,7 @@ public class MyCommandBold extends MmCommand {
 </details> 
 
 <details>
-  <summary>Bold class</summary>
+  <summary>Italics class</summary>
 
   ```java
 @MmCommandSignature(
