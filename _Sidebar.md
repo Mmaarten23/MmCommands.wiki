@@ -5,3 +5,5 @@
  [Configuring the options](Configuring-the-options)
 
  [Creating commands](Creating-commands)
+ 
+ [Creating subcommands](Creating-subcommands)
